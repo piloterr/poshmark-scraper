@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Poshmark Product API](#poshmark-product-api) | `/v2/poshmark/product` | 1 | Get one Poshmark listing from its URL or listing id. |
-| [Poshmark Search API](#poshmark-search-api) | `/v2/poshmark/search` | 1 | List Poshmark listings for a keyword or a search URL. |
+| [Poshmark Product API](#poshmark-product-api) | `/v2/poshmark/product` | 100 | Get one Poshmark listing from its URL or listing id. |
+| [Poshmark Search API](#poshmark-search-api) | `/v2/poshmark/search` | 100 | List Poshmark listings for a keyword or a search URL. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Get one Poshmark listing from its URL or listing id.
 
-`GET | POST https://api.piloterr.com/v2/poshmark/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/poshmark/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -194,7 +194,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List Poshmark listings for a keyword or a search URL.
 
-`GET | POST https://api.piloterr.com/v2/poshmark/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/poshmark/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -386,7 +386,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/poshmark/product` **1**, `/v2/poshmark/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/poshmark/product` **100**, `/v2/poshmark/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Poshmark API return?
 
